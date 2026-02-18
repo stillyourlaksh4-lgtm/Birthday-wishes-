@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happiest Birthday Aradhya 🌸</title>
+
+<style>
+body{
+margin:0;
+background:black;
+color:white;
+font-family:Arial, sans-serif;
+overflow:hidden;
+text-align:center;
+}
+
+#giftSection{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:80px;
+cursor:pointer;
+}
+
+#animation{
+display:none;
+font-size:60px;
+margin-top:100px;
+}
+
+.plane{
+position:absolute;
+white-space:nowrap;
+font-size:22px;
+display:none;
+animation:fly 10s linear infinite;
+}
+
+.plane1{ top:60%; animation-delay:0s;}
+.plane2{ top:65%; animation-delay:2s;}
+.plane3{ top:70%; animation-delay:4s;}
+.plane4{ top:75%; animation-delay:6s;}
+
+@keyframes fly{
+0%{ left:-400px;}
+100%{ left:100%;}
+}
+
+#mainContent{
+display:none;
+padding:40px;
+}
+
+.container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.photo{
+width:300px;
+border-radius:20px;
+box-shadow:0 0 30px pink;
+}
+
+.letter{
+width:45%;
+text-align:left;
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+}
+
+h1{
+color:pink;
+}
+</style>
+</head>
+
+<body>
+
+<div id="giftSection" onclick="startSurprise()">🎁</div>
+
+<div id="animation">🍫 🌹</div>
+
+<div class="plane plane1">✈️ Still I Like You</div>
+<div class="plane plane2">✈️ Still I Like You</div>
+<div class="plane plane3">✈️ Still I Like You</div>
+<div class="plane plane4">✈️ Still I Like You</div>
+
+<div id="mainContent">
+<h1>🌸 Happiest Birthday Aradhya 🌸</h1>
+
+<div class="container">
+<img src="photo.jpg" class="photo">
+
+<div class="letter">
+Happiest Birthday Aradhya 🌸<br><br>
+I still remember that days when I used to say “madam ji 🌹”.<br><br>
+I still want to wish you as a Madam ji but unfortunately we broke up.
+I hope you will response this small gift from my side.
+I know you didn’t want to talk but I was waiting from last 1-2 month for this special day.<br><br>
+Waiting for reply…<br><br>
+<strong>|| Pyari Madam Ji ❤ ||</strong>
+</div>
+</div>
+</div>
+
+<script>
+function startSurprise(){
+document.getElementById("giftSection").style.display="none";
+document.getElementById("animation").style.display="block";
+
+setTimeout(function(){
+document.getElementById("animation").style.display="none";
+
+let planes=document.querySelectorAll(".plane");
+planes.forEach(p=>p.style.display="block");
+
+setTimeout(function(){
+document.getElementById("mainContent").style.display="block";
+document.body.style.overflow="auto";
+},8000);
+
+},3000);
+}
+</script>
+
+</body>
+</html>
